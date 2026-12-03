@@ -20,6 +20,7 @@ const result = document.getElementById('results');
 form.addEventListener('submit', function(event) {
     event.preventDefault();
     const taskCard = document.createElement("div");
+    taskCard.classList.add("task-card");
     const taskText = document.createElement("p");
     taskText.textContent = task.value + ' - ' + subject.value;
     const deleteButton = document.createElement("button");
